@@ -111,7 +111,7 @@ Write-Output "  All changes applied successfully."
 Write-Output "======================================================"
 Write-Output ""
 Write-Output "IMPORTANT: Your machine will perform a FULL SHUTDOWN in 10 seconds."
-Write-Output "           This is NOT a restart — Fast Boot must be bypassed."
+Write-Output "           This is NOT a restart - Fast Boot must be bypassed."
 Write-Output "           After shutdown, manually power on your machine."
 Write-Output "           Docker Desktop should start normally on next boot."
 Write-Output ""
@@ -119,3 +119,4 @@ Write-Output "Press Ctrl+C within 10 seconds to cancel..."
 
 Start-Sleep -Seconds 10
 shutdown /s /f /t 0
+
